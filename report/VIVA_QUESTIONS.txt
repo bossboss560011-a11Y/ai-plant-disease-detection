@@ -1,0 +1,61 @@
+VIVA QUESTIONS & SHORT ANSWERS
+
+1. What is the project?
+An AI-based system that classifies selected plant leaf images into disease classes.
+
+2. Why this project?
+To provide quick image-based assistance for identifying selected visible disease classes.
+
+3. What is computer vision?
+A field of AI concerned with extracting useful information from images or video.
+
+4. What is CNN?
+A deep-learning architecture commonly used for image analysis.
+
+5. Why transfer learning?
+It reuses pretrained visual features and reduces the need to train a large network from scratch.
+
+6. Why MobileNetV2?
+It is a lightweight architecture suitable for efficient inference and future mobile-oriented deployment.
+
+7. What is data augmentation?
+Applying transformations such as flipping, rotation and zoom to training images to improve generalization.
+
+8. What is accuracy?
+Correct predictions divided by total predictions.
+
+9. What is precision?
+Among samples predicted as a class, the proportion that are correct.
+
+10. What is recall?
+Among actual samples of a class, the proportion correctly detected.
+
+11. What is F1-score?
+A combined measure based on precision and recall.
+
+12. What is a confusion matrix?
+A table showing correct and incorrect predictions for each class.
+
+13. Why use train/validation/test sets?
+Training learns parameters; validation supports model selection/tuning; test estimates performance on held-out data.
+
+14. What are the limitations?
+Dataset quality, domain shift between controlled and field images, and similar symptoms can reduce performance.
+
+15. Can the system replace an agricultural expert?
+No. It is an academic image-classification prototype and should support, not replace, expert diagnosis.
+
+16. What is future scope?
+More classes, field images, Grad-CAM, mobile/cloud deployment and multilingual guidance.
+
+17. What is overfitting?
+When a model performs well on training data but poorly on unseen data.
+
+18. What is an epoch?
+One complete pass through the training dataset.
+
+19. What is softmax?
+An output activation that converts logits into class probabilities that sum to 1.
+
+20. What happens when a user uploads an image?
+The image is resized, passed through the trained model, and the highest-probability class is displayed with confidence.

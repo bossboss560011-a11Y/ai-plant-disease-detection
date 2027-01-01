@@ -1,0 +1,22 @@
+FINAL SUBMISSION CHECKLIST
+
+[ ] Python and dependencies installed
+[ ] Dataset selected and documented
+[ ] Train/validation/test folders populated
+[ ] src/train.py executed successfully
+[ ] models/plant_disease_model.keras created
+[ ] models/class_names.json created
+[ ] src/evaluate.py executed
+[ ] results/metrics.json created
+[ ] results/classification_report.json created
+[ ] results/confusion_matrix.png created
+[ ] Training/validation accuracy and loss graphs saved
+[ ] Streamlit app tested
+[ ] Screenshots collected
+[ ] Final report updated with real dataset and real metrics
+[ ] Final PPT updated with real results
+[ ] Viva questions practiced
+[ ] Backup of source code/model/report created
+
+IMPORTANT:
+Do not claim an accuracy number before running the model on the actual dataset.
