@@ -9,7 +9,6 @@ from io import BytesIO
 from pathlib import Path
 import json
 
-import cv2
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -206,8 +205,12 @@ def predict(model, pixels: np.ndarray) -> tuple[int, float, np.ndarray]:
 
 def image_quality(image: Image.Image) -> dict:
     rgb = np.array(ImageOps.exif_transpose(image).convert("RGB"))
-    gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
-    laplacian = cv2.Laplacian(gray, cv2.CV_64F).var()
+    gray = (
+        0.299 * rgb[:, :, 0]
+        + 0.587 * rgb[:, :, 1]
+        + 0.114 * rgb[:, :, 2]
+    )
+    laplacian = np.var(np.diff(gray, n=2, axis=0)) + np.var(np.diff(gray, n=2, axis=1))
     mean_brightness = float(np.mean(gray))
     return {
         "width": rgb.shape[1],
